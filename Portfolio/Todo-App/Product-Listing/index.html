@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Product Listing</h1>
+
+    <input type="text" id="search" placeholder="Search Product">
+
+    <select id="filter">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Fashion">Fashion</option>
+    </select>
+
+    <button onclick="sortLowToHigh()">Price Low-High</button>
+    <button onclick="sortHighToLow()">Price High-Low</button>
+
+    <div id="productList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
